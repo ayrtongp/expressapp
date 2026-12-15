@@ -1,0 +1,5 @@
+services:
+  api:
+    environment:
+      ENABLE_CRON: "false"
+      ENABLE_PORTAO_MQTT: "true"
